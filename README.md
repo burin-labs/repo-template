@@ -25,6 +25,8 @@ has history.
   version updates are off.
 - `.github/pull_request_template.md`: the pull request description contract.
 - `.gitignore`: common editor and operating system noise.
+- `LICENSE-MIT` and `LICENSE-APACHE`: the dual license every open-source
+  repository here uses. Delete both in a repository that stays private.
 
 ## First pull request
 
@@ -48,3 +50,8 @@ cannot weaken its own gate by renaming or dropping a job. The `ci-status`
 job is an aggregator: it runs after everything else, always, and fails when
 any job it waited on failed. Repositories add jobs to `needs`; they do not
 change what the ruleset asks for.
+
+## License
+
+Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
+[MIT license](LICENSE-MIT), at your option.
