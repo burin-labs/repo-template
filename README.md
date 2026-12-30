@@ -21,8 +21,8 @@ has history.
 
 - `.github/workflows/ci.yml`: Markdown and workflow lint, plus the
   `CI status` job the ruleset requires.
-- `.github/dependabot.yml`: weekly grouped GitHub Actions updates with a
-  seven-day cooldown.
+- `.github/dependabot.yml`: security updates for GitHub Actions. Scheduled
+  version updates are off.
 - `.github/pull_request_template.md`: the pull request description contract.
 - `.gitignore`: common editor and operating system noise.
 
